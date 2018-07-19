@@ -31,6 +31,12 @@ dossier config utilisé pour la mise au point du projet ensuite inscrit ds le .g
 
 ##################################################################
 
+source "https://rubygems.org"
+ruby '2.5.1'
+gem 'rubocop', '~> 0.57.2'
+gem 'pry'
+gem 'google_drive_
+gem 'gmail'
 
 
 

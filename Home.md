@@ -17,3 +17,18 @@ projet-mairies
         ├── done.rb
         └── index.rb
 
+##################################################################
+
+rq : 
+gestion des tokens
+.env
+.gitignore
+config.json
+les tokens seront à charger par le correcteur (iscrire cette demande dans le Readme.md)
+
+dossier config utilisé pour la mise au point du projet ensuite inscrit ds le .gitignore
+
+
+
+
+

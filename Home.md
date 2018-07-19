@@ -1,4 +1,4 @@
-Welcome to the projet-mairies wiki!
+#Welcome to the projet-mairies wiki!
 mass-emailing project
 
 projet-mairies
